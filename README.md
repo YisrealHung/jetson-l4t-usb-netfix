@@ -15,9 +15,10 @@ Windows 11 內建了 `UsbNcm` 驅動，接上線會同時出現兩張網卡：
 
 ## 使用方式
 
-1. 將 Jetson 透過 USB-C 接到電腦並確認已開機進入系統。
-2. 對 `JetsonL4TNetFix.exe` 按右鍵 -> **以系統管理員身分執行**。
-3. 程式只會掃描 `USB\VID_0955` 的網卡：若偵測到 RNDIS 與 UsbNcm 同時啟用，會停用 `UsbNcm Host Device` 並保留 `Remote NDIS Compatible Device`，最後檢查 `192.168.55.1` 的 Ping 與 SSH port 22。
+1. 從 [Releases](https://github.com/YisrealHung/jetson-l4t-usb-netfix/releases) 下載最新的 `JetsonL4TNetFix.exe`。
+2. 將 Jetson 透過 USB-C 接到電腦並確認已開機進入系統。
+3. 對 `JetsonL4TNetFix.exe` 按右鍵 -> **以系統管理員身分執行**。
+4. 程式只會掃描 `USB\VID_0955` 的網卡：若偵測到 RNDIS 與 UsbNcm 同時啟用，會停用 `UsbNcm Host Device` 並保留 `Remote NDIS Compatible Device`，最後檢查 `192.168.55.1` 的 Ping 與 SSH port 22。
 
 停用設定 Windows 會記住，之後重插或重開機通常不用再執行一次。
 
